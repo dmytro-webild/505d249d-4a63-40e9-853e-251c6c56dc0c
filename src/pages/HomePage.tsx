@@ -24,6 +24,7 @@ export default function HomePage() {
 
       <div id="hero" data-webild-section="HeroWordmarkWindow" data-webild-section-id="HeroWordmarkWindow-1" data-section="hero" data-scene>
         <HeroWordmarkWindow
+          logoSrc="https://storage.googleapis.com/webild/users/user_3NZAclHEnvgf3VSzesttssgreC8/uploaded-1797483690355-5wvt63we.jpg"
           title="Luxury Sweets"
           description="Exquisite custom cakes and cookies crafted for your most cherished celebrations."
           imageSrc="https://storage.googleapis.com/webild/users/user_3NZAclHEnvgf3VSzesttssgreC8/uploaded-1797482896161-l94kg8hl.jpg"

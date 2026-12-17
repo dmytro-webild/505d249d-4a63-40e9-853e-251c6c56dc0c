@@ -14,6 +14,7 @@ type FooterColumn = { title: string; items: FooterLink[] };
 
 type FooterWordmarkMarqueeProps = {
   wordmark?: string;
+  logoSrc?: string;
   stickerText?: string;
   newsletterTitle?: string;
   emailLabel?: string;
@@ -42,6 +43,7 @@ const DEFAULT_COLUMNS: FooterColumn[] = [
 
 const FooterWordmarkMarquee = ({
   wordmark = "Crumb & Butter",
+  logoSrc,
   stickerText = "come say hi",
   newsletterTitle = "Newsletter",
   emailLabel = "Email*",
@@ -82,6 +84,16 @@ const FooterWordmarkMarquee = ({
       </div>
       <div className="mx-auto mt-[clamp(3rem,6vw,5.5rem)] grid w-[var(--container)] grid-cols-1 gap-[clamp(3rem,5vw,5rem)] lg:grid-cols-[minmax(0,1fr)_minmax(0,1.5fr)]">
         <div className="flex flex-col">
+          {logoSrc && (
+            <div className="mb-4 flex items-center gap-3">
+              <img
+                src={logoSrc}
+                alt={wordmark}
+                className="h-12 w-auto max-w-[3rem] object-contain rounded-full border border-primary/20 p-0.5 bg-background shadow-xs"
+              />
+              <span className="font-[family-name:var(--font-heading)] text-[length:var(--text-h3)] font-semibold text-primary">{wordmark}</span>
+            </div>
+          )}
           <h2 className="text-[length:var(--text-h3)]">{newsletterTitle}</h2>
           <form onSubmit={form.onSubmit} className="mt-6 flex max-w-[34rem] flex-col gap-5">
             {form.honeypot}
