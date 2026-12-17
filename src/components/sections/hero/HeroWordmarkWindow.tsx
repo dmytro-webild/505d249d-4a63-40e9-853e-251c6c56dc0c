@@ -8,6 +8,7 @@ type Cta = { text: string; href?: string };
 type HeroWordmarkWindowProps = {
   title?: string;
   description?: string;
+  logoSrc?: string;
   primaryButton?: Cta;
   imageSrc?: string;
   imageAlt?: string;
@@ -31,6 +32,7 @@ const clamp01 = (v: number) => Math.min(1, Math.max(0, v));
 const HeroWordmarkWindow = ({
   title = "Crumb & Butter",
   description = "All-day brunch and smash burgers on a Chicago corner, made from scratch every morning.",
+  logoSrc,
   primaryButton,
   imageSrc = "https://images.pexels.com/photos/1639557/pexels-photo-1639557.jpeg?auto=compress&cs=tinysrgb&w=1600",
   imageAlt = "",
@@ -105,8 +107,24 @@ const HeroWordmarkWindow = ({
           <motion.div
             ref={headRef}
             style={live ? { opacity: headOpacity, y: headY } : undefined}
-            className="relative z-[1] flex flex-col items-center pb-[clamp(1.5rem,4svh,3rem)] pt-[clamp(5.5rem,13svh,8.5rem)] text-center"
+            className="relative z-[1] flex flex-col items-center pb-[clamp(1.5rem,4svh,3rem)] pt-[clamp(4.5rem,10svh,7rem)] text-center"
           >
+            {logoSrc && (
+              <motion.div
+                initial={live && !handoff ? { opacity: 0, scale: 0.85, y: -10 } : false}
+                animate={{ opacity: 1, scale: 1, y: 0 }}
+                transition={{ duration: 0.9, ease: EASE_OUT, delay: introDelay }}
+                className="mb-4 flex justify-center"
+              >
+                <div className="relative rounded-full p-1.5 border border-primary/20 bg-background/90 shadow-md backdrop-blur-xs">
+                  <img
+                    src={logoSrc}
+                    alt={`${title} Logo`}
+                    className="h-16 md:h-20 w-auto object-contain rounded-full"
+                  />
+                </div>
+              </motion.div>
+            )}
             <h1
               data-hero-title
               aria-label={title}

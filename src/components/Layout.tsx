@@ -8,6 +8,7 @@ export default function Layout() {
       <header data-webild-section="Header">
         <NavbarSlashLinks
           brand="Antoinette Sweets"
+          logoSrc="https://storage.googleapis.com/webild/users/user_3NZAclHEnvgf3VSzesttssgreC8/uploaded-1797483690355-5wvt63we.jpg"
           navItems={[
             {
               name: "About Us",
@@ -43,6 +44,7 @@ export default function Layout() {
       <footer data-webild-section="Footer" id="footer" data-section="footer">
         <FooterWordmarkMarquee
           wordmark="Antoinette Sweets"
+          logoSrc="https://storage.googleapis.com/webild/users/user_3NZAclHEnvgf3VSzesttssgreC8/uploaded-1797483690355-5wvt63we.jpg"
           stickerText="indulge in royalty"
           newsletterTitle="Join the Sweet VIP List"
           emailLabel="Email Address*"
