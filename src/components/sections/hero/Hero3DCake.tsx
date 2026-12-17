@@ -103,12 +103,12 @@ export default function Hero3DCake({
             </div>
           </motion.div>
 
-          {/* Right Column: 3D Custom Cake & Floating Cookies Canvas */}
+          {/* Right Column: 3D Custom Cake Canvas */}
           <motion.div
             initial={reduce ? false : { opacity: 0, scale: 0.95 }}
             animate={{ opacity: 1, scale: 1 }}
             transition={{ duration: 1, delay: 0.15, ease }}
-            className="lg:col-span-6 relative w-full h-[400px] sm:h-[480px] lg:h-[560px] rounded-[var(--radius-lg)] bg-radial from-card via-card/60 to-transparent border border-border/80 shadow-xs p-2 overflow-hidden"
+            className="lg:col-span-6 relative w-full h-[440px] sm:h-[520px] lg:h-[600px] rounded-[var(--radius-lg)] bg-radial from-card via-card/60 to-transparent border border-border/80 shadow-xs p-2 overflow-hidden"
           >
             {/* Interactive hint badge */}
             <div className="absolute top-4 right-4 z-20 pointer-events-none inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-background/80 border border-border font-mono text-[11px] uppercase tracking-[var(--label-tracking)] text-foreground backdrop-blur-xs shadow-xs">
