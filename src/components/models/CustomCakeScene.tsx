@@ -281,7 +281,7 @@ function SugarPeonyTopper({ position }: { position: [number, number, number] }) 
   );
 }
 
-// Photorealistic Multi-Tiered Custom Cake
+// Photorealistic Medium 2-Tiered Custom Cake
 function PhotorealisticCake() {
   const cakeGroup = useRef<THREE.Group>(null);
   const buttercreamTex = useMemo(() => createButtercreamTexture(), []);
@@ -294,33 +294,33 @@ function PhotorealisticCake() {
   });
 
   return (
-    <group ref={cakeGroup} position={[0, -0.45, 0]}>
+    <group ref={cakeGroup} position={[0, -0.15, 0]}>
 
       {/* 1. ELEGANT GOLD PEDESTAL CAKE STAND */}
       {/* Base Disc */}
-      <mesh position={[0, -1.22, 0]} castShadow receiveShadow>
-        <cylinderGeometry args={[1.55, 1.75, 0.12, 64]} />
+      <mesh position={[0, -1.05, 0]} castShadow receiveShadow>
+        <cylinderGeometry args={[1.25, 1.45, 0.1, 64]} />
         <meshPhysicalMaterial color={GOLD} metalness={0.92} roughness={0.18} clearcoat={0.4} />
       </mesh>
       {/* Stem Flute */}
-      <mesh position={[0, -0.96, 0]} castShadow>
-        <cylinderGeometry args={[0.32, 0.52, 0.42, 32]} />
+      <mesh position={[0, -0.82, 0]} castShadow>
+        <cylinderGeometry args={[0.26, 0.42, 0.36, 32]} />
         <meshPhysicalMaterial color={GOLD} metalness={0.92} roughness={0.18} clearcoat={0.4} />
       </mesh>
       {/* Stand Top Plate */}
-      <mesh position={[0, -0.71, 0]} castShadow receiveShadow>
-        <cylinderGeometry args={[1.72, 1.72, 0.1, 64]} />
+      <mesh position={[0, -0.61, 0]} castShadow receiveShadow>
+        <cylinderGeometry args={[1.38, 1.38, 0.08, 64]} />
         <meshPhysicalMaterial color={GOLD} metalness={0.9} roughness={0.2} clearcoat={0.3} />
       </mesh>
       {/* Cake Board Under Tier 1 */}
-      <mesh position={[0, -0.63, 0]}>
-        <cylinderGeometry args={[1.52, 1.52, 0.06, 64]} />
+      <mesh position={[0, -0.54, 0]}>
+        <cylinderGeometry args={[1.22, 1.22, 0.05, 64]} />
         <meshPhysicalMaterial color={CREAM_FROSTING} roughness={0.3} />
       </mesh>
 
       {/* 2. BOTTOM TIER (Tier 1) - Smooth Textured Cream Buttercream */}
       <mesh position={[0, -0.16, 0]} castShadow receiveShadow>
-        <cylinderGeometry args={[1.45, 1.45, 0.88, 64]} />
+        <cylinderGeometry args={[1.14, 1.14, 0.72, 64]} />
         <meshPhysicalMaterial
           color={CREAM_FROSTING}
           bumpMap={buttercreamTex ?? undefined}
@@ -332,16 +332,16 @@ function PhotorealisticCake() {
         />
       </mesh>
       {/* Tier 1 Gold Ribbon Trim */}
-      <mesh position={[0, -0.52, 0]}>
-        <torusGeometry args={[1.46, 0.028, 16, 64]} />
+      <mesh position={[0, -0.48, 0]}>
+        <torusGeometry args={[1.15, 0.024, 16, 64]} />
         <meshPhysicalMaterial color={GOLD} metalness={0.94} roughness={0.15} />
       </mesh>
       {/* Tier 1 Piped Buttercream Pearl Border */}
-      <PipedButtercreamBorder radius={1.47} yPosition={-0.58} count={34} color={CREAM_FROSTING} bumpTex={buttercreamTex} />
+      <PipedButtercreamBorder radius={1.16} yPosition={-0.51} count={28} color={CREAM_FROSTING} bumpTex={buttercreamTex} />
 
-      {/* 3. MIDDLE TIER (Tier 2) - Blush Pink Velvet Buttercream */}
-      <mesh position={[0, 0.58, 0]} castShadow receiveShadow>
-        <cylinderGeometry args={[1.04, 1.04, 0.76, 64]} />
+      {/* 3. TOP TIER (Tier 2) - Blush Pink Velvet Buttercream with Gold Leaf Flakes */}
+      <mesh position={[0, 0.48, 0]} castShadow receiveShadow>
+        <cylinderGeometry args={[0.78, 0.78, 0.62, 64]} />
         <meshPhysicalMaterial
           color={BLUSH_PINK}
           bumpMap={buttercreamTex ?? undefined}
@@ -353,37 +353,21 @@ function PhotorealisticCake() {
         />
       </mesh>
       {/* Tier 2 Gold Scalloped Ring Accent */}
-      <mesh position={[0, 0.94, 0]}>
-        <torusGeometry args={[1.05, 0.024, 16, 64]} />
+      <mesh position={[0, 0.78, 0]}>
+        <torusGeometry args={[0.79, 0.02, 16, 64]} />
         <meshPhysicalMaterial color={GOLD} metalness={0.94} roughness={0.15} />
       </mesh>
       {/* Tier 2 Piped Frosting Border */}
-      <PipedButtercreamBorder radius={1.06} yPosition={0.22} count={26} color={BLUSH_PINK} bumpTex={buttercreamTex} />
+      <PipedButtercreamBorder radius={0.80} yPosition={0.18} count={22} color={BLUSH_PINK} bumpTex={buttercreamTex} />
 
-      {/* 4. TOP TIER (Tier 3) - Cream Buttercream with Gold Leaf Flakes */}
-      <mesh position={[0, 1.24, 0]} castShadow receiveShadow>
-        <cylinderGeometry args={[0.68, 0.68, 0.62, 64]} />
-        <meshPhysicalMaterial
-          color={CREAM_FROSTING}
-          bumpMap={buttercreamTex ?? undefined}
-          bumpScale={0.015}
-          roughness={0.42}
-          metalness={0.02}
-          clearcoat={0.2}
-          clearcoatRoughness={0.4}
-        />
-      </mesh>
-      {/* Tier 3 Piped Border */}
-      <PipedButtercreamBorder radius={0.69} yPosition={0.95} count={18} color={CREAM_FROSTING} bumpTex={buttercreamTex} />
+      {/* Authentic Gold Leaf Foil Patches on Top & Bottom Tiers */}
+      <GoldLeafPatch position={[0.42, 0.52, 0.48]} rotation={[0.2, 0.7, 0.15]} scale={[0.22, 0.32, 0.015]} />
+      <GoldLeafPatch position={[-0.46, 0.58, -0.38]} rotation={[-0.25, -0.6, 0.2]} scale={[0.18, 0.26, 0.015]} />
+      <GoldLeafPatch position={[0.68, -0.12, -0.62]} rotation={[0.1, -0.9, -0.1]} scale={[0.26, 0.36, 0.015]} />
+      <GoldLeafPatch position={[-0.72, -0.22, 0.52]} rotation={[-0.15, 0.8, 0.25]} scale={[0.24, 0.30, 0.015]} />
 
-      {/* Authentic Gold Leaf Foil Patches on Top & Middle Tiers */}
-      <GoldLeafPatch position={[0.48, 1.26, 0.45]} rotation={[0.2, 0.7, 0.15]} scale={[0.24, 0.38, 0.015]} />
-      <GoldLeafPatch position={[-0.49, 1.34, -0.32]} rotation={[-0.25, -0.6, 0.2]} scale={[0.2, 0.28, 0.015]} />
-      <GoldLeafPatch position={[0.78, 0.62, -0.62]} rotation={[0.1, -0.9, -0.1]} scale={[0.3, 0.42, 0.015]} />
-      <GoldLeafPatch position={[-0.82, 0.54, 0.58]} rotation={[-0.15, 0.8, 0.25]} scale={[0.26, 0.35, 0.015]} />
-
-      {/* 5. SUGAR PEONY FLOWER & CREST TOPPER */}
-      <SugarPeonyTopper position={[0, 1.56, 0]} />
+      {/* 4. SUGAR PEONY FLOWER & CREST TOPPER */}
+      <SugarPeonyTopper position={[0, 0.79, 0]} />
 
     </group>
   );
@@ -438,7 +422,7 @@ export default function CustomCakeScene() {
   return (
     <div className="relative size-full min-h-[380px] md:min-h-[520px] flex items-center justify-center">
       <Canvas
-        camera={{ position: [0, 0.4, 5.8], fov: 40 }}
+        camera={{ position: [0, 0.3, 4.8], fov: 40 }}
         gl={{ antialias: true, alpha: true, powerPreference: "high-performance" }}
         className="w-full h-full cursor-grab active:cursor-grabbing"
       >
@@ -473,45 +457,45 @@ export default function CustomCakeScene() {
         {/* Orbiting / Floating Realistic Chocolate Chip Cookies around the Cake */}
         <Float speed={2.2} rotationIntensity={0.7} floatIntensity={1.1} floatingRange={[-0.18, 0.18]}>
           <RealisticChocChipCookie
-            position={[-2.35, 1.15, 0.5]}
+            position={[-1.85, 0.9, 0.4]}
             rotation={[0.4, 0.3, 0.5]}
-            scale={1.1}
+            scale={1.05}
             spinSpeed={0.35}
           />
         </Float>
 
         <Float speed={1.9} rotationIntensity={0.6} floatIntensity={0.9} floatingRange={[-0.15, 0.15]}>
           <RealisticChocChipCookie
-            position={[2.3, 0.85, -0.4]}
+            position={[1.8, 0.65, -0.3]}
             rotation={[-0.3, 0.6, 0.2]}
-            scale={1.05}
+            scale={1.0}
             spinSpeed={-0.28}
           />
         </Float>
 
         <Float speed={2.6} rotationIntensity={0.9} floatIntensity={1.3} floatingRange={[-0.22, 0.22]}>
           <RealisticChocChipCookie
-            position={[-2.15, -0.75, 0.7]}
+            position={[-1.7, -0.55, 0.5]}
             rotation={[0.5, -0.4, 0.3]}
-            scale={0.95}
+            scale={0.9}
             spinSpeed={0.42}
           />
         </Float>
 
         <Float speed={2.0} rotationIntensity={0.65} floatIntensity={0.85} floatingRange={[-0.16, 0.16]}>
           <RealisticChocChipCookie
-            position={[2.2, -0.65, 0.6]}
+            position={[1.75, -0.45, 0.5]}
             rotation={[0.2, -0.5, 0.4]}
-            scale={1.0}
+            scale={0.95}
             spinSpeed={-0.3}
           />
         </Float>
 
         <Float speed={2.7} rotationIntensity={1.0} floatIntensity={1.4} floatingRange={[-0.25, 0.25]}>
           <RealisticChocChipCookie
-            position={[0.3, 2.25, -0.7]}
+            position={[0.25, 1.75, -0.5]}
             rotation={[-0.5, 0.7, -0.3]}
-            scale={0.9}
+            scale={0.85}
             spinSpeed={0.38}
           />
         </Float>
@@ -521,9 +505,9 @@ export default function CustomCakeScene() {
 
         {/* Natural Ground Contact Shadow */}
         <ContactShadows
-          position={[0, -1.82, 0]}
+          position={[0, -1.35, 0]}
           opacity={0.5}
-          scale={8.5}
+          scale={7.2}
           blur={2.4}
           far={4.8}
           color="#3D2B1F"
