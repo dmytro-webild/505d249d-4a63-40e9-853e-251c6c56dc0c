@@ -17,10 +17,10 @@ const ease = [0.22, 1, 0.36, 1] as const;
 export default function Hero3DCake({
   title = "Sweet Creations for Every Occasion",
   subtitle = "Exquisite custom cakes and cookies crafted for your most cherished celebrations.",
-  primaryCtaText = "Request a Custom Order",
-  primaryCtaHref = "#contact-reserve-form",
-  secondaryCtaText,
-  secondaryCtaHref,
+  primaryCtaText = "Request a Custom Cake",
+  primaryCtaHref = "https://shop.antoinettesweets.com/shop/custom",
+  secondaryCtaText = "Shop Now",
+  secondaryCtaHref = "https://shop.antoinettesweets.com/shop",
   ariaLabel = "Hero section",
 }: Hero3DCakeProps) {
   const reduce = useReducedMotion();
@@ -67,7 +67,7 @@ export default function Hero3DCake({
             </p>
 
             {/* CTAs */}
-            <div className="flex flex-col sm:flex-row items-center gap-4 w-full sm:w-auto mb-10">
+            <div className="flex flex-col sm:flex-row items-center gap-4 w-full sm:w-auto mb-4">
               <a
                 href={primaryCtaHref}
                 className="btn-primary w-full sm:w-auto px-8 py-3.5 text-base inline-flex items-center justify-center gap-2 group shadow-md"
@@ -78,7 +78,7 @@ export default function Hero3DCake({
 
               {secondaryCtaText && (
                 <a
-                  href={secondaryCtaHref ?? "#"}
+                  href={secondaryCtaHref ?? "https://shop.antoinettesweets.com/shop"}
                   className="btn-secondary w-full sm:w-auto px-6 py-3.5 text-base inline-flex items-center justify-center gap-2"
                 >
                   <span className="btn-label">{secondaryCtaText}</span>
@@ -86,20 +86,31 @@ export default function Hero3DCake({
               )}
             </div>
 
+            {/* Track Order Quick Link */}
+            <div className="mb-8">
+              <a
+                href="https://shop.antoinettesweets.com/shop/track"
+                className="inline-flex items-center gap-1.5 font-mono text-[length:var(--text-small)] uppercase tracking-[var(--label-tracking)] text-muted-foreground hover:text-foreground transition-colors"
+              >
+                <span>Looking for an existing order?</span>
+                <span className="underline underline-offset-4 font-semibold text-foreground">Track an Order →</span>
+              </a>
+            </div>
+
             {/* Categories / Highlights */}
             <div className="grid grid-cols-3 gap-4 pt-6 border-t border-border w-full max-w-lg text-center lg:text-left">
-              <div>
-                <p className="font-[family-name:var(--font-heading)] text-xl font-semibold text-foreground">Custom Cakes</p>
-                <p className="font-mono text-[length:var(--text-small)] text-muted-foreground uppercase tracking-[var(--label-tracking)]">Bespoke Tiers</p>
-              </div>
-              <div>
-                <p className="font-[family-name:var(--font-heading)] text-xl font-semibold text-foreground">Luxury Cookies</p>
-                <p className="font-mono text-[length:var(--text-small)] text-muted-foreground uppercase tracking-[var(--label-tracking)]">Royal Iced</p>
-              </div>
-              <div>
-                <p className="font-[family-name:var(--font-heading)] text-xl font-semibold text-foreground">Artisanal Sweets</p>
-                <p className="font-mono text-[length:var(--text-small)] text-muted-foreground uppercase tracking-[var(--label-tracking)]">Scratch Baked</p>
-              </div>
+              <a href="https://shop.antoinettesweets.com/shop/cakes" className="group block transition-opacity hover:opacity-80">
+                <p className="font-[family-name:var(--font-heading)] text-xl font-semibold text-foreground group-hover:text-primary">Shop Cakes</p>
+                <p className="font-mono text-[length:var(--text-small)] text-muted-foreground uppercase tracking-[var(--label-tracking)]">Bespoke Tiers →</p>
+              </a>
+              <a href="https://shop.antoinettesweets.com/shop/cupcakes" className="group block transition-opacity hover:opacity-80">
+                <p className="font-[family-name:var(--font-heading)] text-xl font-semibold text-foreground group-hover:text-primary">Shop Cupcakes</p>
+                <p className="font-mono text-[length:var(--text-small)] text-muted-foreground uppercase tracking-[var(--label-tracking)]">Royal Treats →</p>
+              </a>
+              <a href="https://shop.antoinettesweets.com/shop/track" className="group block transition-opacity hover:opacity-80">
+                <p className="font-[family-name:var(--font-heading)] text-xl font-semibold text-foreground group-hover:text-primary">Track Order</p>
+                <p className="font-mono text-[length:var(--text-small)] text-muted-foreground uppercase tracking-[var(--label-tracking)]">Order Status →</p>
+              </a>
             </div>
           </motion.div>
 

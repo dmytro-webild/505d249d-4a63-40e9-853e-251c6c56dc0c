@@ -76,6 +76,28 @@ const ContactReserveForm = ({
               {description}
             </motion.p>
           )}
+
+          {/* Quick Shop & Order Tracking Links */}
+          <motion.div
+            initial={reduce ? false : { opacity: 0, y: 12 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, margin: "0px 0px -10% 0px" }}
+            transition={{ duration: 0.9, ease, delay: 0.2 }}
+            className="mt-6 p-4 rounded-[var(--radius-card)] border border-border bg-card/60 flex flex-col sm:flex-row sm:items-center justify-between gap-3 shadow-xs"
+          >
+            <div>
+              <p className="font-[family-name:var(--font-heading)] font-semibold text-foreground">Ordering Online?</p>
+              <p className="font-mono text-[length:var(--text-small)] text-muted-foreground uppercase tracking-[var(--label-tracking)]">Visit our shop or track your order status</p>
+            </div>
+            <div className="flex flex-wrap items-center gap-2">
+              <a href="https://shop.antoinettesweets.com/shop" className="btn-primary text-xs py-2 px-3.5 inline-flex items-center">
+                <span className="btn-label font-mono uppercase tracking-[var(--label-tracking)]">Shop Now</span>
+              </a>
+              <a href="https://shop.antoinettesweets.com/shop/track" className="btn-secondary text-xs py-2 px-3.5 inline-flex items-center">
+                <span className="btn-label font-mono uppercase tracking-[var(--label-tracking)]">Track Order</span>
+              </a>
+            </div>
+          </motion.div>
           <motion.form
             onSubmit={form.onSubmit}
             initial={reduce ? false : { opacity: 0, y: 12 }}
