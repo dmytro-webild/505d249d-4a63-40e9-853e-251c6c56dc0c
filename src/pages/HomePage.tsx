@@ -26,8 +26,10 @@ export default function HomePage() {
         <Hero3DCake
           title="Sweet Creations for Every Occasion"
           subtitle="Exquisite custom cakes and cookies crafted for your most cherished celebrations."
-          primaryCtaText="Request a Custom Order"
-          primaryCtaHref="#contact-reserve-form"
+          primaryCtaText="Request a Custom Cake"
+          primaryCtaHref="https://shop.antoinettesweets.com/shop/custom"
+          secondaryCtaText="Shop Now"
+          secondaryCtaHref="https://shop.antoinettesweets.com/shop"
         />
       </div>
 
@@ -128,8 +130,8 @@ export default function HomePage() {
                 "Local white-glove delivery"
               ],
               cta: {
-                text: "Inquire Now",
-                href: "#contact-reserve-form"
+                text: "Shop Cupcakes",
+                href: "https://shop.antoinettesweets.com/shop/cupcakes"
               }
             },
             {
@@ -144,8 +146,8 @@ export default function HomePage() {
                 "Priority scheduling service"
               ],
               cta: {
-                text: "Inquire Now",
-                href: "#contact-reserve-form"
+                text: "Request a Custom Cake",
+                href: "https://shop.antoinettesweets.com/shop/custom"
               },
               featured: true
             },
@@ -161,8 +163,8 @@ export default function HomePage() {
                 "Dedicated pastry chef"
               ],
               cta: {
-                text: "Inquire Now",
-                href: "#contact-reserve-form"
+                text: "Order Now",
+                href: "https://shop.antoinettesweets.com/shop"
               }
             }
           ]}

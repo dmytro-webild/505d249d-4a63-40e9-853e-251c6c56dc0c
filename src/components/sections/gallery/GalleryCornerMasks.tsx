@@ -119,6 +119,17 @@ const GalleryCornerMasks = ({
             </motion.ul>
           ))}
         </div>
+        <div className="mt-12 flex flex-wrap items-center justify-center gap-4">
+          <a href="https://shop.antoinettesweets.com/shop/cakes" className="btn-primary">
+            <p className="btn-label font-mono uppercase tracking-[var(--label-tracking)]">Shop Cakes</p>
+          </a>
+          <a href="https://shop.antoinettesweets.com/shop/cupcakes" className="btn-secondary">
+            <p className="btn-label font-mono uppercase tracking-[var(--label-tracking)]">Shop Cupcakes</p>
+          </a>
+          <a href="https://shop.antoinettesweets.com/shop/custom" className="btn-secondary">
+            <p className="btn-label font-mono uppercase tracking-[var(--label-tracking)]">Request a Custom Cake</p>
+          </a>
+        </div>
       </div>
     </section>
   );

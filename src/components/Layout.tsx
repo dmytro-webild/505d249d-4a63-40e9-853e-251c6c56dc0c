@@ -11,29 +11,33 @@ export default function Layout() {
           logoSrc="https://storage.googleapis.com/webild/users/user_3NZAclHEnvgf3VSzesttssgreC8/uploaded-1797483690355-5wvt63we.jpg"
           navItems={[
             {
+              name: "Shop All",
+              href: "https://shop.antoinettesweets.com/shop"
+            },
+            {
+              name: "Shop Cakes",
+              href: "https://shop.antoinettesweets.com/shop/cakes"
+            },
+            {
+              name: "Shop Cupcakes",
+              href: "https://shop.antoinettesweets.com/shop/cupcakes"
+            },
+            {
+              name: "Request Custom Cake",
+              href: "https://shop.antoinettesweets.com/shop/custom"
+            },
+            {
+              name: "Track Order",
+              href: "https://shop.antoinettesweets.com/shop/track"
+            },
+            {
               name: "About Us",
               href: "#about"
-            },
-            {
-              name: "Creations",
-              href: "#gallery-corner-masks"
-            },
-            {
-              name: "Custom Pricing",
-              href: "#pricing-workshop-tickets"
-            },
-            {
-              name: "Testimonials",
-              href: "#testimonial"
-            },
-            {
-              name: "Inquire",
-              href: "#contact-reserve-form"
             }
           ]}
           primaryButton={{
-            text: "Inquire Now",
-            href: "#contact-reserve-form"
+            text: "Shop Now",
+            href: "https://shop.antoinettesweets.com/shop"
           }}
           introDelay={3}
         />
@@ -55,19 +59,32 @@ export default function Layout() {
           caption="/Crafting royal custom cakes and cookies"
           columns={[
             {
-              title: "Menu",
+              title: "Shop Online",
               items: [
                 {
-                  label: "Custom Cakes",
-                  href: "#gallery-corner-masks"
+                  label: "Shop Now / Order Now",
+                  href: "https://shop.antoinettesweets.com/shop"
                 },
                 {
-                  label: "Luxury Cookies",
-                  href: "#gallery-corner-masks"
+                  label: "Shop Cakes",
+                  href: "https://shop.antoinettesweets.com/shop/cakes"
                 },
                 {
-                  label: "Sweet Tables",
-                  href: "#gallery-corner-masks"
+                  label: "Shop Cupcakes",
+                  href: "https://shop.antoinettesweets.com/shop/cupcakes"
+                }
+              ]
+            },
+            {
+              title: "Custom & Tracking",
+              items: [
+                {
+                  label: "Request a Custom Cake",
+                  href: "https://shop.antoinettesweets.com/shop/custom"
+                },
+                {
+                  label: "Track an Order",
+                  href: "https://shop.antoinettesweets.com/shop/track"
                 }
               ]
             },
